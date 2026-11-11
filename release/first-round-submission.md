@@ -2,6 +2,19 @@
 
 2026-10-22，提交评审稿，尚未提交Git或由教师验收。代码基线17a4a3776080247ec7e19fe3ab3b05a9b787edd9，本轮主要为文档整理及登记/批准元数据澄清，无IPC功能变更。
 
+## 六项提交材料（2026-11-11 补充）
+
+| 要求 | 阅读与核验入口 |
+| --- | --- |
+| 需求 | [需求分析](../docs/requirements-analysis.md)说明来源、场景、风险和范围。 |
+| 规约 | [规格 v0.3](../docs/specification.md)与[验收矩阵](../docs/acceptance-matrix.md)给出行为及可验证条件。 |
+| ADR、前置调研与研究路线 | [调研与验证路线](../docs/adr/research-and-validation.md)追踪到[四份 ADR](../docs/adr/README.md)和实际证据。 |
+| 项目级 Harness | [AGENTS](../AGENTS.md)、[Harness 清单](../docs/harness-manifest.md)及[开发约定](../docs/development-conventions.md)覆盖开发、AI 操作、代码、文档、日志和观测。 |
+| Global、Plan、Tasks | [Intent](../docs/intent.md)承载项目级目标和范围，[项目工作流](../docs/项目工作流.md)给出初期阶段及任务拆分规则，[当前计划](../docs/plan.md)和[任务卡](../docs/tasks)记录实际工作分解。 |
+| 可执行代码与部分评测证据 | 主机回归入口为 `python -m unittest discover -s tests -v`。按[第03—04章入口](chapters03-04-submission.md)可查原生对照语料、逐例结果、日志、检查命令和比较报告。 |
+
+当前为评审材料，规约冻结、伙伴独立复现与教师验收状态见[连续性与移交](continuity.md)。
+
 ## 必交材料
 
 | 产物 | 入口 | 覆盖内容 |

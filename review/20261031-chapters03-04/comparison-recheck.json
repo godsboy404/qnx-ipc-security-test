@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-10-31T11:47:12.284191+00:00",
+  "command": [
+    "C:\\Users\\zrz51\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "scripts/compare_native_defense.py",
+    "evidence/native-fuzz-runs/20261017T122304Z-ad2730f7",
+    "evidence/native-fuzz-runs/20261017T122327Z-0b2f7718"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.15899890000582673,
+  "timing_scope": "subprocess start through archive verification, comparison write and output capture; not QNX request execution",
+  "executor": "AI assistant on author host",
+  "execution_scope": "historical_archive_recheck",
+  "peer_reproduced": false,
+  "qnx_live_execution": false,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "base_commit": "343cc70e689ef0e2fba8cb902e6541aefab883ac",
+  "new_comparison_path": "D:\\Users\\Downloads\\QNXsec\\qnx-ipc-security-test\\evidence\\native-comparisons\\20261031T114712Z-8cdf400c",
+  "human_minutes": null,
+  "human_minutes_status": "not recorded",
+  "model_api_calls": 0,
+  "model_api_cost_status": "no external model API called; assistant session cost not measured",
+  "stdout_sha256": "a46a4907ceccc69869e6048a0a0eec5a1e6bd33af3cd67167a6f7c23c1d981ec"
+}

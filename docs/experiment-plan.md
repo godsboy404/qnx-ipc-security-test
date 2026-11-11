@@ -13,6 +13,8 @@
 
 ipcsec/metrics.py的false_positive_rate = 结构合法用例中decision不为ALLOW的数量 / 结构合法总数。保留旧字段及原始summary，此字段更准确表示结构合法输入非放行比例，包含正确限流，不能称为策略错误误拒率。invalid_prevention_rate与invalid_allow_rate按结构非法oracle分组；语法非法不等于恶意，语法合法不等于安全。
 
+展示名称以[指标字典](metric-display.md)为准，本轮提交引用14/34的合法非放行比例，不称误报率；算法与旧归档不变。
+
 ## 候选分析口径（尚未改计算实现）
 
 | 指标 | 分子 / 分母 |

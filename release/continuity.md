@@ -1,6 +1,6 @@
 # 连续性与移交
 
-更新2026-10-22。整理基线17a4a3776080247ec7e19fe3ab3b05a9b787edd9，另含未提交TASK-09及本轮文档Diff；当前文件不能自称已提交或已冻结。首轮提交入口[first-round-submission.md](first-round-submission.md)。
+更新2026-10-31。本轮起点HEAD为343cc70e689ef0e2fba8cb902e6541aefab883ac、工作树干净；本轮新增修改尚未提交/冻结。2026-10-22整理基线17a4a37及当时文档差异留在首轮记录，不描述为今天的工作树状态。首轮入口[first-round-submission.md](first-round-submission.md)；新课件入口[chapters03-04-submission.md](chapters03-04-submission.md)。
 
 | 事项 | 当前表述 |
 | --- | --- |
@@ -19,6 +19,14 @@
 2026-10-19复查81项主机测试及档案审计记录见review/20261019-personal-rounds-recheck.md；历史local-check 131706为76项、133034为79项，不修改。2026-10-22本轮核验与文件身份见first-round-submission.md所列报告，主机检查不等于QNX新运行或伙伴复现。
 
 历史原生Run及源码映射见docs/acceptance-matrix.md，不能把不同版本拼成一次验收。旧build/handoff/20261019T131126Z-cc2e526c早于个人修改及本次整理，不作最新提交包；新包以实际生成记录为准。
+
+## 本轮新课件进展（2026-10-31）
+
+已新增检查、原生历史对照及成本说明；作者侧AI重新运行比较器通过，不是QNX新运行或伙伴复现。指标展示统一为结构合法输入非放行比例，旧字段与档案不变。伙伴最小核查NOT_RUN，须实际新输出及范围说明；最终签署待完成。新课件不要求本轮建设评价Agent，旧正式事件适用性待教师总体安排，不从旧表自动推导本轮全部门。核验日志见本轮入口。
+
+## 六项提交材料（2026-11-11）
+
+已在[第一轮提交入口](first-round-submission.md#六项提交材料2026-11-11-补充)汇总需求、规约、ADR、项目级 Harness、Global/Plan/Tasks 和评测证据。补充的调研路线及开发约定为评审材料。后续研究仍为提案，伙伴核查保持 `NOT_RUN`。
 
 ## 接续动作
 
