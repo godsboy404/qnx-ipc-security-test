@@ -1,6 +1,6 @@
 # E3独立审查执行材料
 
-状态：READY_FOR_REVIEW，独立执行NOT_RUN。教师已同意选题（见review/teacher-approval-20261019.md），最终课程验收与签署pending。AI生成的内部Finding不冒充伙伴Finding。
+状态：READY_FOR_REVIEW，PARTIAL_PEER_REVIEW；独立实机执行NOT_RUN。邓一帆已提交归档复核与限流复算报告（得分80/100），登记DEF-01至DEF-05；陈侧83/100报告的项目归属未核实，不作为本项目E3依据。教师已同意选题（见review/teacher-approval-20261019.md），正式E3、独立新Run与最终签署pending。AI生成的内部Finding不冒充伙伴Finding。
 
 ## 交给伙伴的材料
 
@@ -23,10 +23,10 @@
 
 | Claim或Finding | 伙伴执行证据 | 结论/级别 | 作者回应 | 复核及关闭 |
 | --- | --- | --- | --- | --- |
-| SEC-03 | NOT_RUN | pending | pending | pending |
-| OBS-01 | NOT_RUN | pending | pending | pending |
-| ISO-01 | NOT_RUN | pending | pending | pending |
-| INT-F-01独立复现 | NOT_RUN | pending | pending | pending |
-| CH-01候选/回滚 | NOT_RUN | pending | pending | pending |
+| SEC-03 | 邓侧归档复核确认128用例中94非法拦截，原始命令和独立新Run待补 | PARTIAL_PASS | DEF-02审计盲区待修复；未升级为独立实机通过 | pending |
+| OBS-01 | 邓侧报告复核34条限流结果且材料身份待核对；原始输出待补 | PARTIAL_PASS | DEF-01至DEF-04中的版本/字节一致性问题待复验 | pending |
+| ISO-01 | 邓侧归档静态核验撤权/退出/暂停；实机重跑NOT_RUN | INSUFFICIENT_EVIDENCE | 完整隔离和回复侧取消语义仍未知 | pending |
+| INT-F-01独立复现 | 邓侧复算确认拒绝不占槽及窗口恢复语义；独立新序列证据待补 | PARTIAL_PASS | DEF-03联合撤权恢复用例待补 | pending |
+| CH-01候选/回滚 | 候选仍为模拟演练；邓侧未提供正式E2批准和原生重跑 | NOT_ADOPTED | 教师批准和独立QNX证据仍pending | pending |
 
 工具只能生成建议；姓名、耗时、贡献、实际操作及最终签署由本人填写。伙伴提出的新需求先进入变更流程，不能改写旧证据。

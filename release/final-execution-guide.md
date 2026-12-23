@@ -22,7 +22,7 @@ python -m ipcsec.local_check verify --folder <上一步输出目录>
 | 次序 | 实际执行者与工作 | 必须留下的结果 |
 | --- | --- | --- |
 | 1 | 张润泽、陈卫吉已登记并报告完成两轮角色交换；补日志及版本引用 | `review/roles.md`，实际修改/Commit、运行ID、验证意见、AI建议取舍 |
-| 2 | 独立伙伴按 `partner-reproduction.md` 接收交接包，在自己的环境操作 | ZIP哈希、新运行与环境差异；`review/partner-reproduction-record.md`；无法执行QNX则记NOT_RUN |
+| 2 | 独立伙伴按 `partner-reproduction.md` 接收交接包，在自己的环境操作 | 邓侧归档摘要、DEF、ZIP哈希、新运行与环境差异；`review/partner-reproduction-record.md`；邓侧实机重跑未完成则保持NOT_RUN，陈侧报告归属未核实时不计入Gate |
 | 3 | 独立标注者先填写 `eval/real-claim-review-card.md`，再比较模型结果 | 独立有限结论、引用和分歧原因；不复制AI答案作真值 |
 | 4 | 按课堂要求实际完成E1并接受质询 | 基于现有ADR0002负结果，补真人工时、重复Trial口径及决策；不倒填测量 |
 | 5 | 对CH-01取得具体变更决定后实施正式E2 | 原提案、批准版本、验收及回滚记录；当前默认仍10，不能把选题批准当上限5变更批准 |

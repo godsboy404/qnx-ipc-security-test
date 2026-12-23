@@ -15,7 +15,7 @@ QNX资源管理器通过消息处理客户端操作。仅观察一次请求是�
 | 用户及课程任务 | 可实施的攻防实验、需求/规格/ADR首轮交付 | 本轮用户明确要求；项目intent及适配评估 |
 | 教师 | 选题、规格与课程产物验收 | review/teacher-approval-20261019.md仅记载用户转述的选题同意；其他确认待实际记录 |
 | 张润泽、陈卫吉 | 实现、交叉验证、个人解释和交接 | review/roles.md及personal-rounds；两轮完成由用户报告，引用待收尾 |
-| 独立伙伴邓一帆 | 在自己的环境复现并给出审查意见 | release/partner-reproduction.md；尚无完成记录 |
+| 独立伙伴邓一帆 | 在自己的环境复现并给出审查意见 | release/partner-reproduction.md；已收到归档复核/限流复算报告（得分80/100），实机重跑及正式签署仍NOT_RUN/pending |
 | 环境所有者 | 限定目标、预算、停止与恢复 | docs/intent.md与harness-manifest.md |
 
 ## 场景、风险与需求推导
